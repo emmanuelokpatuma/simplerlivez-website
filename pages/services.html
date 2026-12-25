@@ -1,9 +1,9 @@
 {% extends "base.html" %}
 {% from "icons.html" import icon %}
 {% set title = "Websites, apps, marketing & design for businesses – SimplerLivez" %}
-{% set description = "Business websites, online stores, web and mobile apps, social media marketing, SEO, branding and cloud support for businesses in the UK and Canada." %}
+{% set description = "Business websites, online stores, web and mobile apps, social media marketing, SEO, branding and cloud support for businesses worldwide. We work remotely with clients anywhere." %}
 {% block schema %}
-<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfessionalService","name":site.legal_name,"url":site.url~"/services/","email":site.email,"areaServed":["United Kingdom","Canada"],"address":{"@type":"PostalAddress","addressLocality":"Harrogate","addressCountry":"GB"},
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfessionalService","name":site.legal_name,"url":site.url~"/services/","email":site.email,"areaServed":"Worldwide","address":{"@type":"PostalAddress","addressLocality":"Harrogate","addressCountry":"GB"},
  "hasOfferCatalog":{"@type":"OfferCatalog","name":"SimplerLivez services","itemListElement":[
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Websites and online stores"}},
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Apps and software"}},
@@ -19,8 +19,8 @@
     <p class="lead">Websites, online stores, apps, marketing and design, built by the engineers behind our own live apps. Tell us what you need and we’ll send a clear quote.</p>
     <div class="btns"><a class="btn" href="#quote" data-interest="Website or online store">Get a free quote</a><a class="btn alt" href="#work">See our work</a></div>
     <div class="trust">
-      <span>{{ icon('uk') }}Based in Harrogate, UK</span>
-      <span>{{ icon('globe') }}Serving businesses in the UK and Canada</span>
+      <span>{{ icon('globe') }}Working with businesses worldwide</span>
+      <span>{{ icon('chat') }}Remote-first, any time zone</span>
       <span>{{ icon('check') }}Clear quotes, no jargon</span>
     </div>
   </section>
@@ -128,7 +128,7 @@
     <div class="sec-head center reveal"><span class="eyebrow g">FAQ</span><h2>Questions, answered</h2></div>
     <div class="faq reveal">
       <details open><summary>How much does a project cost?</summary><p>Every business is different, so we quote each project after a short chat. You get a fixed price in writing before any work starts.</p></details>
-      <details><summary>Do you work with businesses outside the UK?</summary><p>Yes. We work with businesses across the UK and Canada, and can quote in pounds or Canadian dollars.</p></details>
+      <details><summary>Do you work with businesses outside the UK?</summary><p>Yes. We work remotely with businesses anywhere in the world, with calls, previews and updates arranged around your time zone.</p></details>
       <details><summary>Can you look after my website after it launches?</summary><p>Yes. Our care plans cover updates, security, backups and small changes, so your site keeps working.</p></details>
       <details><summary>Can I combine services?</summary><p>Yes, and it often saves money. Many businesses start with a website and add marketing, design or an app later.</p></details>
     </div>
@@ -140,7 +140,7 @@
     <div class="cta-dark reveal">
       <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Free quote</span>
       <h2>Tell us about your business.</h2>
-      <p>What do you need, and by when? We’ll reply with next steps and a clear quote. UK and Canadian businesses welcome.</p>
+      <p>What do you need, and by when? We’ll reply with next steps and a clear quote. Businesses anywhere in the world are welcome.</p>
       <p style="margin-top:22px"><a href="mailto:{{ site.email }}"><b>{{ site.email }}</b></a></p>
     </div>
     {% include "form.html" %}
