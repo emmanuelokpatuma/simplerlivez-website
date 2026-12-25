@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+{% from "icons.html" import icon %}
+{% set title = "Websites, apps, marketing & design for businesses – SimplerLivez" %}
+{% set description = "Business websites, online stores, web and mobile apps, social media marketing, SEO, branding and cloud support for businesses in the UK and Canada." %}
+{% block schema %}
+<script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfessionalService","name":site.legal_name,"url":site.url~"/services/","email":site.email,"areaServed":["United Kingdom","Canada"],"address":{"@type":"PostalAddress","addressLocality":"Harrogate","addressCountry":"GB"},
+ "hasOfferCatalog":{"@type":"OfferCatalog","name":"SimplerLivez services","itemListElement":[
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Websites and online stores"}},
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Apps and software"}},
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Digital marketing"}},
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding and design"}},
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"Cloud and startup tech support"}}]}}|tojson }}</script>
+{% endblock %}
+{% block main %}
+<div class="wrap">
+  <section class="page-hero">
+    <span class="eyebrow g">Services for businesses</span>
+    <h1>Everything your business needs online, <em style="color:var(--green-2)">from one team.</em></h1>
+    <p class="lead">Websites, online stores, apps, marketing and design, built by the engineers behind our own live apps. Tell us what you need and we’ll send a clear quote.</p>
+    <div class="btns"><a class="btn" href="#quote" data-interest="Website or online store">Get a free quote</a><a class="btn alt" href="#work">See our work</a></div>
+    <div class="trust">
+      <span>{{ icon('uk') }}Based in Harrogate, UK</span>
+      <span>{{ icon('globe') }}Serving businesses in the UK and Canada</span>
+      <span>{{ icon('check') }}Clear quotes, no jargon</span>
+    </div>
+  </section>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="svc svc-nav">
+      <a class="reveal" href="#websites">{{ icon('globe') }}<h3>Websites &amp; online stores</h3><p>Business sites, e-commerce, redesigns and care plans.</p></a>
+      <a class="reveal" href="#apps-software">{{ icon('phone') }}<h3>Apps &amp; software</h3><p>Web apps, mobile apps and custom software.</p></a>
+      <a class="reveal" href="#marketing">{{ icon('megaphone') }}<h3>Digital marketing</h3><p>Social media, Facebook &amp; Instagram ads, SEO and content.</p></a>
+      <a class="reveal" href="#design">{{ icon('pen') }}<h3>Branding &amp; design</h3><p>Logos, flyers, brochures, posters and packaging.</p></a>
+      <a class="reveal" href="#cloud-tech">{{ icon('cloud') }}<h3>Cloud &amp; IT solutions</h3><p>Cloud, hosting, cost cutting and startup tech support.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="websites">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">01 · Websites &amp; online stores</span><h2>A website that brings in customers</h2><p class="lead">Fast, mobile-friendly sites that explain what you do and make it easy to buy, book or get in touch.</p></div>
+    <div class="svc">
+      <div class="reveal">{{ icon('globe') }}<h3>Business website design</h3><p>A professional site built around your services, with contact forms, maps and reviews.</p></div>
+      <div class="reveal">{{ icon('cart') }}<h3>E-commerce website development</h3><p>Online stores with secure card payments, stock, delivery options and order emails.</p></div>
+      <div class="reveal">{{ icon('wrench') }}<h3>Website redesign &amp; maintenance</h3><p>Refresh an outdated site, then keep it updated, secure, backed up and fast.</p></div>
+      <div class="reveal">{{ icon('box') }}<h3>E-commerce &amp; online business solutions</h3><p>Booking systems, payments, digital products and the tools to run your business online.</p></div>
+    </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="#quote" data-interest="Website or online store">Quote my website</a></div>
+  </div>
+</section>
+
+<section class="alt" id="apps-software">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow g">02 · Apps &amp; software</span><h2>Apps and software that fit how you work</h2><p class="lead">We build and run our own apps on iPhone, Android and the web, so we know what it takes to launch and support one.</p></div>
+    <div class="svc">
+      <div class="reveal">{{ icon('phone') }}<h3>Mobile app development</h3><p>iPhone and Android apps, from first idea to the App Store and Google Play.</p></div>
+      <div class="reveal">{{ icon('code') }}<h3>Web application development</h3><p>Customer portals, dashboards, booking and management systems that run in the browser.</p></div>
+      <div class="reveal">{{ icon('cube') }}<h3>Software development</h3><p>Custom software, integrations and automation that replace spreadsheets and manual work.</p></div>
+      <div class="reveal">{{ icon('shield') }}<h3>IT &amp; technology solutions</h3><p>Advice and setup for the systems, accounts and tools your team relies on every day.</p></div>
+    </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="#quote" data-interest="App or software">Discuss my app</a></div>
+  </div>
+</section>
+
+<section id="marketing">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">03 · Digital marketing</span><h2>Get found, get followed, get customers</h2><p class="lead">Marketing that runs every week, so your business stays visible without taking over your time.</p></div>
+    <div class="svc">
+      <div class="reveal">{{ icon('users') }}<h3>Social media marketing</h3><p>A plan for the platforms your customers use, with posts that sound like you.</p></div>
+      <div class="reveal">{{ icon('megaphone') }}<h3>Facebook &amp; Instagram advertising</h3><p>Targeted ad campaigns, set up, tested and reported on in plain English.</p></div>
+      <div class="reveal">{{ icon('search') }}<h3>Search engine optimisation (SEO)</h3><p>Help people find you on Google when they search for what you sell.</p></div>
+      <div class="reveal">{{ icon('calendar') }}<h3>Content creation &amp; scheduling</h3><p>Posts, graphics, short videos and blog articles, planned and published on schedule.</p></div>
+    </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="#quote" data-interest="Digital marketing">Grow my business online</a></div>
+  </div>
+</section>
+
+<section class="alt" id="design">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow g">04 · Branding &amp; design</span><h2>Look the part, online and in print</h2><p class="lead">A consistent look across your logo, print and packaging makes a small business look established.</p></div>
+    <div class="svc">
+      <div class="reveal">{{ icon('pen') }}<h3>Logo design</h3><p>A clear, memorable logo with versions for your website, social media and print.</p></div>
+      <div class="reveal">{{ icon('chat') }}<h3>Flyers, brochures &amp; posters</h3><p>Print-ready designs for events, promotions, menus and price lists.</p></div>
+      <div class="reveal">{{ icon('box') }}<h3>Product packaging design</h3><p>Labels and packaging that stand out on the shelf and meet printer specifications.</p></div>
+    </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="#quote" data-interest="Branding & design">Start my design</a></div>
+  </div>
+</section>
+
+<section id="cloud-tech">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">05 · Cloud &amp; IT solutions</span><h2>Solid technology behind the scenes</h2><p class="lead">Nearly a decade of cloud and back-end engineering, including work with banking clients, on AWS, Azure and Google Cloud.</p></div>
+    <div class="svc">
+      <div class="reveal">{{ icon('cloud') }}<h3>Hosting &amp; cloud setup</h3><p>Reliable hosting, domains, email and cloud infrastructure set up properly from day one.</p></div>
+      <div class="reveal">{{ icon('pound') }}<h3>Cloud cost cutting</h3><p>Find the waste in your cloud bill. Past clients have cut costs by up to 60%.</p></div>
+      <div class="reveal">{{ icon('rocket') }}<h3>Startup technical support</h3><p>Hands-on help taking a product from idea to a reliable launch.</p></div>
+    </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="#quote" data-interest="Cloud consulting">Talk about my systems</a><a class="btn alt" href="/consulting/">More on consulting &amp; training</a></div>
+  </div>
+</section>
+
+<section class="alt" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow g">Our work</span><h2>We build and run our own products too</h2><p class="lead">The same team that builds for clients designed, launched and markets these.</p></div>
+    <div class="svc">
+      <a class="reveal" href="/dietary-insight/">{{ icon('camera') }}<h3>Dietary Insight</h3><p>AI nutrition app live on the App Store and Google Play, with subscriptions, alerts and a food diary.</p></a>
+      <a class="reveal" href="{{ site.routinebuddy_url }}" rel="noopener">{{ icon('calendar') }}<h3>RoutineBuddy</h3><p>Picture schedules and tap-to-speak boards for carers and support workers, on the web.</p></a>
+      <a class="reveal" href="{{ site.blog }}">{{ icon('search') }}<h3>Daily health blog</h3><p>An SEO-focused blog publishing a new guide every day, built to bring in search traffic.</p></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head center reveal"><span class="eyebrow">How it works</span><h2>From first message to launch</h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Tell us what you need</h3><p>Send a short message about your business and goals. A real person replies.</p></div>
+      <div class="step reveal"><h3>Get a clear quote</h3><p>We agree the scope, price and timeline in writing before any work starts.</p></div>
+      <div class="step reveal"><h3>We build, you approve</h3><p>Regular previews, so you see progress and nothing goes live without your OK.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head center reveal"><span class="eyebrow g">FAQ</span><h2>Questions, answered</h2></div>
+    <div class="faq reveal">
+      <details open><summary>How much does a project cost?</summary><p>Every business is different, so we quote each project after a short chat. You get a fixed price in writing before any work starts.</p></details>
+      <details><summary>Do you work with businesses outside the UK?</summary><p>Yes. We work with businesses across the UK and Canada, and can quote in pounds or Canadian dollars.</p></details>
+      <details><summary>Can you look after my website after it launches?</summary><p>Yes. Our care plans cover updates, security, backups and small changes, so your site keeps working.</p></details>
+      <details><summary>Can I combine services?</summary><p>Yes, and it often saves money. Many businesses start with a website and add marketing, design or an app later.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap contact">
+    <div class="cta-dark reveal">
+      <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Free quote</span>
+      <h2>Tell us about your business.</h2>
+      <p>What do you need, and by when? We’ll reply with next steps and a clear quote. UK and Canadian businesses welcome.</p>
+      <p style="margin-top:22px"><a href="mailto:{{ site.email }}"><b>{{ site.email }}</b></a></p>
+    </div>
+    {% include "form.html" %}
+  </div>
+</section>
+{% endblock %}

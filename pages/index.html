@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "icons.html" import icon %}
 {% set title = "SimplerLivez – Smart apps for simpler living" %}
-{% set description = "Smart, simple apps for everyday life: Dietary Insight checks your meals in a photo, RoutineBuddy helps carers. Plus cloud consulting and training." %}
+{% set description = "Smart, simple apps for everyday life, plus websites, apps, marketing, design and cloud services for businesses in the UK and Canada." %}
 {% block schema %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
  {"@type":"Question","name":"Is Dietary Insight free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every new user gets 7 days of Premium free, then keeps the free plan with 3 AI scans a day. Premium is £3.99 a month for unlimited scans and extra health features."}},
@@ -128,16 +128,18 @@
 <section class="alt" id="services">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="eyebrow g">Consulting &amp; training</span>
-      <h2>How SimplerLivez helps</h2>
-      <p class="lead">Beyond our apps, we help startups, teams and the next generation of engineers build on solid cloud foundations.</p>
+      <span class="eyebrow g">Services for businesses</span>
+      <h2>How SimplerLivez helps your business</h2>
+      <p class="lead">Beyond our own apps, we build websites, apps, marketing and design for businesses in the UK and Canada, backed by serious cloud engineering.</p>
     </div>
-    <div class="svc">
-      <a class="reveal" href="/consulting/#startups">{{ icon('rocket') }}<h3>Startup technical support</h3><p>Hands-on help taking your product from idea to a reliable launch.</p></a>
-      <a class="reveal" href="/consulting/#cloud">{{ icon('pound') }}<h3>Cloud cost optimisation</h3><p>Find the waste in your cloud bill. Past clients have cut costs by up to 60%.</p></a>
-      <a class="reveal" href="/consulting/#cloud">{{ icon('cube') }}<h3>Cloud &amp; Kubernetes consultancy</h3><p>Infrastructure, containers, DevOps and databases across AWS, GCP and Azure.</p></a>
-      <a class="reveal" href="/consulting/#training">{{ icon('cap') }}<h3>Teaching &amp; career training</h3><p>Practical cloud and DevOps training for teams, institutions and young people.</p></a>
+    <div class="svc svc-nav">
+      <a class="reveal" href="/services/#websites">{{ icon('globe') }}<h3>Websites &amp; online stores</h3><p>Business websites, e-commerce, redesigns and ongoing maintenance.</p></a>
+      <a class="reveal" href="/services/#apps-software">{{ icon('phone') }}<h3>Apps &amp; software</h3><p>Web and mobile apps, custom software and IT solutions.</p></a>
+      <a class="reveal" href="/services/#marketing">{{ icon('megaphone') }}<h3>Digital marketing</h3><p>Social media, Facebook &amp; Instagram ads, SEO, content and scheduling.</p></a>
+      <a class="reveal" href="/services/#design">{{ icon('pen') }}<h3>Branding &amp; design</h3><p>Logos, flyers, brochures, posters and product packaging.</p></a>
+      <a class="reveal" href="/consulting/">{{ icon('cloud') }}<h3>Cloud, consulting &amp; training</h3><p>Cloud cost cutting (up to 60% for past clients), startup tech support and career training.</p></a>
     </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="/services/">See all services</a><a class="btn alt" href="/services/#quote">Get a free quote</a></div>
   </div>
 </section>
 
@@ -179,7 +181,7 @@
     <div class="cta-dark reveal">
       <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Let’s talk</span>
       <h2>Start living simpler today.</h2>
-      <p>Questions about our apps, a cloud project, training for your team, or joining the Smart Count waitlist? A real person reads every message.</p>
+      <p>Questions about our apps, a website or app for your business, marketing, a cloud project or training? A real person reads every message.</p>
       <p style="margin-top:22px"><a href="mailto:{{ site.email }}"><b>{{ site.email }}</b></a></p>
       <div class="btns" style="margin-top:24px">
         <a class="store" style="background:#fff;color:#0d1510!important" href="{{ links.ios }}" rel="noopener">{% include "apple.svg" %}<span><small>Download on the</small>App Store</span></a>

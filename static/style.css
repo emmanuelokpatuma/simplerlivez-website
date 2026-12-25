@@ -266,3 +266,4 @@ form .btn{justify-self:start}
 .lp-btn:hover{transform:translateY(-2px)}
 .lp-main{background:var(--green);color:#fff;border:0}
 @media (prefers-color-scheme:dark){.lp-main{color:#0d1510}}
+.svc-nav{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}

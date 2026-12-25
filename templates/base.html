@@ -41,6 +41,7 @@
     <nav aria-label="Main">
       <a href="/#apps"{% if path == '/' %} class="on"{% endif %}>Apps</a>
       <a href="/dietary-insight/"{% if path == '/dietary-insight/' %} class="on"{% endif %}>Dietary Insight</a>
+      <a href="/services/"{% if path == '/services/' %} class="on"{% endif %}>Services</a>
       <a href="/consulting/"{% if path == '/consulting/' %} class="on"{% endif %}>Consulting &amp; training</a>
       <a href="{{ site.blog }}">Blog</a>
       <a href="/support/"{% if path == '/support/' %} class="on"{% endif %}>Support</a>
@@ -54,11 +55,11 @@
     <div class="foot-grid">
       <div class="foot-about">
         <a class="brand" href="/"><img src="/img/sl-mark.png" alt="" width="34" height="34" loading="lazy"><span><b>Simpler</b><i>Livez</i></span></a>
-        <p>{{ site.tagline }} Smart apps and practical tech help, built in Harrogate, UK.</p>
+        <p>{{ site.tagline }} Smart apps, websites and practical tech help for businesses in the UK and Canada.</p>
         <p class="stores"><a class="store" href="{{ links.ios }}" rel="noopener">{% include "apple.svg" %}<span><small>Download on the</small>App Store</span></a><a class="store" href="{{ links.play }}" rel="noopener">{% include "play.svg" %}<span><small>Get it on</small>Google Play</span></a></p>
       </div>
       <div><p class="foot-h">Apps</p><a href="/dietary-insight/">Dietary Insight</a><a href="{{ site.routinebuddy_url }}" rel="noopener">RoutineBuddy</a><a href="/#apps">Smart Count <em>(coming soon)</em></a></div>
-      <div><p class="foot-h">Company</p><a href="/#about">About</a><a href="/consulting/">Consulting &amp; training</a><a href="{{ site.blog }}">Blog</a><a href="/support/">Support</a><a href="/#contact">Contact</a></div>
+      <div><p class="foot-h">Company</p><a href="/#about">About</a><a href="/services/">Services for businesses</a><a href="/consulting/">Consulting &amp; training</a><a href="{{ site.blog }}">Blog</a><a href="/support/">Support</a><a href="/#contact">Contact</a></div>
       <div><p class="foot-h">Follow</p><a href="{{ site.social.facebook }}" rel="noopener">Facebook</a><a href="{{ site.social.instagram }}" rel="noopener">Instagram</a><a href="{{ site.social.flipboard }}" rel="noopener">Flipboard</a></div>
       <div><p class="foot-h">Legal</p><a href="/privacy-policy/">Privacy policy</a><a href="/terms/">Terms &amp; conditions</a><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
     </div>
