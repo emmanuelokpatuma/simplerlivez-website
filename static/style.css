@@ -267,3 +267,15 @@ form .btn{justify-self:start}
 .lp-main{background:var(--green);color:#fff;border:0}
 @media (prefers-color-scheme:dark){.lp-main{color:#0d1510}}
 .svc-nav{grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+.pf-filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:32px}
+.pf-filter button{font:600 15px var(--sans);padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.pf-filter button.on{background:var(--green);border-color:var(--green);color:#fff}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:24px}
+.pf{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.pf[hidden]{display:none}
+.pf img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;border-bottom:1px solid var(--line)}
+.pf-body{padding:22px 24px 26px}
+.pf-body h3{margin:10px 0 6px}.pf-body p{color:var(--muted);font-size:15.5px;margin:0 0 12px}
+.pf-tags{display:flex;flex-wrap:wrap;gap:8px}.pf-tags span{font:700 12px var(--sans);letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:var(--leaf-soft);color:var(--green-2)}
+.pf-tags .live{background:var(--mint);color:var(--green)}.pf-tags .concept{background:var(--orange-soft);color:var(--orange)}
+.pf-note{margin-top:28px;color:var(--muted);font-size:14.5px}

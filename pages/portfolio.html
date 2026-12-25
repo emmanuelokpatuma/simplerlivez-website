@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% set title = "Portfolio: websites, apps, design & marketing samples – SimplerLivez" %}
+{% set description = "Sample work from SimplerLivez: live apps on the App Store and Google Play, websites, an SEO blog, ebook design, social media carousels, plus logo, flyer, packaging and online store concepts." %}
+{% set works = [
+  {"img":"dietary-insight","cat":"apps","tag":"Mobile app","live":true,"title":"Dietary Insight","text":"AI food-photo nutrition app for iPhone and Android, with health alerts, healthier swaps and in-app subscriptions.","url":"/dietary-insight/","cta":"See the app"},
+  {"img":"routinebuddy","cat":"apps","tag":"Web app","live":true,"title":"RoutineBuddy","text":"A web app with picture schedules and tap-to-speak boards that help carers build calm routines.","url":site.routinebuddy_url,"cta":"Visit RoutineBuddy"},
+  {"img":"simplerlivez-website","cat":"web","tag":"Business website","live":true,"title":"SimplerLivez website","text":"This site: a fast, search-friendly company website with app downloads, service pages and a working contact form.","url":"/","cta":"View the homepage"},
+  {"img":"blog","cat":"marketing","tag":"Content & SEO","live":true,"title":"Daily health blog","text":"An SEO-focused blog that publishes a new guide every day and sends readers to the app stores.","url":site.blog,"cta":"Read the blog"},
+  {"img":"social-carousels","cat":"marketing","tag":"Social media","live":true,"title":"Social media carousel series","text":"A 17-part carousel series for Instagram and LinkedIn: written, designed and scheduled.","url":"","cta":""},
+  {"img":"ebook-series","cat":"design","tag":"Print & digital design","live":true,"title":"Ebook series","text":"Three ebooks: cover design, branding and fully designed 90 to 118-page interiors.","url":"","cta":""},
+  {"img":"ecommerce-concept","cat":"web","tag":"E-commerce","live":false,"title":"Kola & Pepper online store","text":"An online grocery store with product pages, basket and secure checkout, designed for mobile shoppers.","url":"","cta":""},
+  {"img":"logo-concepts","cat":"design","tag":"Logo design","live":false,"title":"Logo designs","text":"Logos for a grocery brand, a plumbing company and a yoga studio, each with its own colours and type.","url":"","cta":""},
+  {"img":"flyer-concept","cat":"design","tag":"Flyers & print","live":false,"title":"Flyer and menu card","text":"A grand-opening flyer and a print-ready restaurant menu card.","url":"","cta":""},
+  {"img":"packaging-concept","cat":"design","tag":"Packaging design","live":false,"title":"Coffee packaging range","text":"A three-bag coffee range with a shared label system and roast-strength markers.","url":"","cta":""}
+] %}
+{% block main %}
+<div class="wrap">
+  <section class="page-hero">
+    <span class="eyebrow g">Portfolio</span>
+    <h1>Work we’ve built, <em style="color:var(--green-2)">and what we can build for you.</em></h1>
+    <p class="lead">Live apps, websites and marketing we run every day, plus design concepts that show our range. Like something here? We’ll make one for your business.</p>
+    <div class="btns"><a class="btn" href="/services/#quote">Get a free quote</a><a class="btn alt" href="/services/">See our services</a></div>
+  </section>
+</div>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="pf-filter reveal" role="group" aria-label="Filter work">
+      <button class="on" data-f="all">All work</button>
+      <button data-f="web">Websites</button>
+      <button data-f="apps">Apps</button>
+      <button data-f="design">Design</button>
+      <button data-f="marketing">Marketing</button>
+    </div>
+    <div class="pf-grid">
+      {% for w in works %}
+      <article class="pf reveal" data-cat="{{ w.cat }}">
+        <img src="/img/portfolio/{{ w.img }}.webp" alt="{{ w.title }}" width="1200" height="800" loading="lazy">
+        <div class="pf-body">
+          <div class="pf-tags"><span>{{ w.tag }}</span>{% if w.live %}<span class="live">● Live project</span>{% else %}<span class="concept">Concept</span>{% endif %}</div>
+          <h3>{{ w.title }}</h3>
+          <p>{{ w.text }}</p>
+          {% if w.url %}<a class="more" href="{{ w.url }}"{% if w.url.startswith('http') %} rel="noopener"{% endif %}>{{ w.cta }} →</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="pf-note reveal"><b>Live project</b> means it’s built and running today. <b>Concept</b> means a sample design made to show our style. Names in concepts are invented.</p>
+  </div>
+</section>
+
+<section id="quote">
+  <div class="wrap contact">
+    <div class="cta-dark reveal">
+      <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Your project next</span>
+      <h2>Want something like this?</h2>
+      <p>Tell us what your business needs and we’ll reply with ideas and a clear quote. We work with businesses anywhere in the world.</p>
+      <p style="margin-top:22px"><a href="mailto:{{ site.email }}"><b>{{ site.email }}</b></a></p>
+    </div>
+    {% include "form.html" %}
+  </div>
+</section>
+<script>
+document.querySelectorAll('.pf-filter button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.pf-filter button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.pf').forEach(c=>{c.hidden=!(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)});
+}));
+</script>
+{% endblock %}
