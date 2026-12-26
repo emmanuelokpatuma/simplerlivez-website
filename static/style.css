@@ -279,3 +279,4 @@ form .btn{justify-self:start}
 .pf-tags{display:flex;flex-wrap:wrap;gap:8px}.pf-tags span{font:700 12px var(--sans);letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:var(--leaf-soft);color:var(--green-2)}
 .pf-tags .live{background:var(--mint);color:var(--green)}.pf-tags .concept{background:var(--orange-soft);color:var(--orange)}
 .pf-note{margin-top:28px;color:var(--muted);font-size:14.5px}
+.steps-4{grid-template-columns:repeat(4,1fr)}@media (max-width:980px){.steps-4{grid-template-columns:1fr 1fr}}@media (max-width:560px){.steps-4{grid-template-columns:1fr}}
