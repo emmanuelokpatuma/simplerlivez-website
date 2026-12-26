@@ -1,12 +1,13 @@
 {% extends "base.html" %}
 {% from "icons.html" import icon %}
 {% set title = "Websites, apps, marketing & design for businesses – SimplerLivez" %}
-{% set description = "Business websites, online stores, web and mobile apps, social media marketing, SEO, branding and cloud support for businesses worldwide. We work remotely with clients anywhere." %}
+{% set description = "Business websites, online stores, web and mobile apps, AI receptionists and automation, social media marketing, SEO, branding and cloud support for businesses worldwide. We work remotely with clients anywhere." %}
 {% block schema %}
 <script type="application/ld+json">{{ {"@context":"https://schema.org","@type":"ProfessionalService","name":site.legal_name,"url":site.url~"/services/","email":site.email,"areaServed":"Worldwide","address":{"@type":"PostalAddress","addressLocality":"Harrogate","addressCountry":"GB"},
  "hasOfferCatalog":{"@type":"OfferCatalog","name":"SimplerLivez services","itemListElement":[
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Websites and online stores"}},
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Apps and software"}},
+  {"@type":"Offer","itemOffered":{"@type":"Service","name":"AI receptionist and automation"}},
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Digital marketing"}},
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding and design"}},
   {"@type":"Offer","itemOffered":{"@type":"Service","name":"Cloud and startup tech support"}}]}}|tojson }}</script>
@@ -31,6 +32,7 @@
     <div class="svc svc-nav">
       <a class="reveal" href="#websites">{{ icon('globe') }}<h3>Websites &amp; online stores</h3><p>Business sites, e-commerce, redesigns and care plans.</p></a>
       <a class="reveal" href="#apps-software">{{ icon('phone') }}<h3>Apps &amp; software</h3><p>Web apps, mobile apps and custom software.</p></a>
+      <a class="reveal" href="#ai">{{ icon('bot') }}<h3>AI receptionist &amp; automation</h3><p>Answers calls and WhatsApp, takes bookings, hands over to you.</p></a>
       <a class="reveal" href="#marketing">{{ icon('megaphone') }}<h3>Digital marketing</h3><p>Social media, Facebook &amp; Instagram ads, SEO and content.</p></a>
       <a class="reveal" href="#design">{{ icon('pen') }}<h3>Branding &amp; design</h3><p>Logos, flyers, brochures, posters and packaging.</p></a>
       <a class="reveal" href="#cloud-tech">{{ icon('cloud') }}<h3>Cloud &amp; IT solutions</h3><p>Cloud, hosting, cost cutting and startup tech support.</p></a>
@@ -64,9 +66,22 @@
   </div>
 </section>
 
-<section id="marketing">
+<section id="ai">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">03 · Digital marketing</span><h2>Get found, get followed, get customers</h2><p class="lead">Marketing that runs every week, so your business stays visible without taking over your time.</p></div>
+    <div class="sec-head reveal"><span class="eyebrow">03 · AI receptionist &amp; automation</span><h2>Never miss a call, message or booking again</h2><p class="lead">An AI receptionist that answers your phone and WhatsApp in a natural, friendly voice, books appointments and passes anything important straight to you. Built for small businesses.</p></div>
+    <div class="svc">
+      <div class="reveal">{{ icon('headset') }}<h3>AI voice receptionist</h3><p>Answers calls day and night in a natural voice, which can be modelled on your own, and handles common questions about prices, hours and services.</p></div>
+      <div class="reveal">{{ icon('chat') }}<h3>WhatsApp booking assistant</h3><p>Replies to WhatsApp messages instantly, takes bookings and sends reminders, so customers aren’t left waiting.</p></div>
+      <div class="reveal">{{ icon('users') }}<h3>Smooth handover to a human</h3><p>When a customer needs a person, or a question is outside what it knows, it passes the conversation and details to you or your team.</p></div>
+      <div class="reveal">{{ icon('bot') }}<h3>AI implementation for small businesses</h3><p>We find where AI saves you time, set it up with your existing tools and show your team how to use it.</p></div>
+    </div>
+    <div class="btns reveal" style="margin-top:32px"><a class="btn" href="#quote" data-interest="AI receptionist or automation">Get my AI receptionist</a></div>
+  </div>
+</section>
+
+<section class="alt" id="marketing">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow g">04 · Digital marketing</span><h2>Get found, get followed, get customers</h2><p class="lead">Marketing that runs every week, so your business stays visible without taking over your time.</p></div>
     <div class="svc">
       <div class="reveal">{{ icon('users') }}<h3>Social media marketing</h3><p>A plan for the platforms your customers use, with posts that sound like you.</p></div>
       <div class="reveal">{{ icon('megaphone') }}<h3>Facebook &amp; Instagram advertising</h3><p>Targeted ad campaigns, set up, tested and reported on in plain English.</p></div>
@@ -77,9 +92,9 @@
   </div>
 </section>
 
-<section class="alt" id="design">
+<section id="design">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow g">04 · Branding &amp; design</span><h2>Look the part, online and in print</h2><p class="lead">A consistent look across your logo, print and packaging makes a small business look established.</p></div>
+    <div class="sec-head reveal"><span class="eyebrow">05 · Branding &amp; design</span><h2>Look the part, online and in print</h2><p class="lead">A consistent look across your logo, print and packaging makes a small business look established.</p></div>
     <div class="svc">
       <div class="reveal">{{ icon('pen') }}<h3>Logo design</h3><p>A clear, memorable logo with versions for your website, social media and print.</p></div>
       <div class="reveal">{{ icon('chat') }}<h3>Flyers, brochures &amp; posters</h3><p>Print-ready designs for events, promotions, menus and price lists.</p></div>
@@ -89,9 +104,9 @@
   </div>
 </section>
 
-<section id="cloud-tech">
+<section class="alt" id="cloud-tech">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="eyebrow">05 · Cloud &amp; IT solutions</span><h2>Solid technology behind the scenes</h2><p class="lead">Nearly a decade of cloud and back-end engineering, including work with banking clients, on AWS, Azure and Google Cloud.</p></div>
+    <div class="sec-head reveal"><span class="eyebrow g">06 · Cloud &amp; IT solutions</span><h2>Solid technology behind the scenes</h2><p class="lead">Nearly a decade of cloud and back-end engineering, including work with banking clients, on AWS, Azure and Google Cloud.</p></div>
     <div class="svc">
       <div class="reveal">{{ icon('cloud') }}<h3>Hosting &amp; cloud setup</h3><p>Reliable hosting, domains, email and cloud infrastructure set up properly from day one.</p></div>
       <div class="reveal">{{ icon('pound') }}<h3>Cloud cost cutting</h3><p>Find the waste in your cloud bill. Past clients have cut costs by up to 60%.</p></div>
@@ -101,7 +116,7 @@
   </div>
 </section>
 
-<section class="alt" id="work">
+<section id="work">
   <div class="wrap">
     <div class="sec-head reveal"><span class="eyebrow g">Our work</span><h2>We build and run our own products too</h2><p class="lead">The same team that builds for clients designed, launched and markets these.</p></div>
     <div class="svc">
@@ -113,7 +128,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="sec-head center reveal"><span class="eyebrow">How it works</span><h2>From first message to launch</h2></div>
     <div class="steps">
@@ -124,7 +139,7 @@
   </div>
 </section>
 
-<section class="alt" id="faq">
+<section id="faq">
   <div class="wrap">
     <div class="sec-head center reveal"><span class="eyebrow g">FAQ</span><h2>Questions, answered</h2></div>
     <div class="faq reveal">
@@ -136,7 +151,7 @@
   </div>
 </section>
 
-<section id="quote">
+<section class="alt" id="quote">
   <div class="wrap contact">
     <div class="cta-dark reveal">
       <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Free quote</span>
