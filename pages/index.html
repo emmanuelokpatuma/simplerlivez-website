@@ -183,7 +183,7 @@
       <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#fff">Let’s talk</span>
       <h2>Start living simpler today.</h2>
       <p>Questions about our apps, a website or app for your business, marketing, a cloud project or training? A real person reads every message.</p>
-      <p style="margin-top:22px"><a href="mailto:{{ site.email }}"><b>{{ site.email }}</b></a></p>
+      {% include "contact-lines.html" %}
       <div class="btns" style="margin-top:24px">
         <a class="store" style="background:#fff;color:#0d1510!important" href="{{ links.ios }}" rel="noopener">{% include "apple.svg" %}<span><small>Download on the</small>App Store</span></a>
         <a class="store" style="background:#fff;color:#0d1510!important" href="{{ links.play }}" rel="noopener">{% include "play.svg" %}<span><small>Get it on</small>Google Play</span></a>
